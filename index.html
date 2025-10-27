@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="question-header">
+      <h2 id="question"></h2>
+      <div class="timer">
+        <svg class="progress-ring" width="60" height="60">
+          <circle class="progress-ring__circle" stroke="#00aaff" stroke-width="6" fill="transparent" r="26" cx="30" cy="30"/>
+        </svg>
+        <div class="timer-text" id="timer">10</div>
+      </div>
+    </div>
+    <div id="options"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
